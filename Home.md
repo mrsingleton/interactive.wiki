@@ -1,6 +1,5 @@
-# Interactive Reporting
-## Data Journalism and Digital Storytelling course
-### CUNY Grad School of Journalism
-#### tk4
-##### tk5
-###### tk6
+###### Interactive Reporting
+
+This course covers Data Journalism and Digital Storytelling
+
+CUNY Grad School of Journalism
